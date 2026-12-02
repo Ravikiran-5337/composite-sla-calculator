@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Composite SLA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Composite SLA Calculator</h1>
+    <p>Multi-Tier Architecture Availability Dashboard</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Configure Service Tiers</h2>
+
+      <label for="tierCount">Number of service tiers</label>
+      <input type="number" id="tierCount" min="1" max="20" value="3">
+      <button id="generateBtn">Generate Tiers</button>
+
+      <div id="tierInputs"></div>
+      <button id="calculateBtn">Calculate Composite SLA</button>
+      <button id="resetBtn" class="reset">Reset</button>
+      <p id="error" role="alert"></p>
+    </section>
+
+    <section class="card result">
+      <h2>Overall Composite SLA</h2>
+      <div id="finalResult">--</div>
+      <p id="availabilityStatus">Enter tier values to begin</p>
+    </section>
+
+    <section class="card">
+      <h2>Tier Availability Breakdown</h2>
+      <div id="breakdown">No calculation yet.</div>
+    </section>
+
+    <section class="card">
+      <h2>Availability Chart</h2>
+      <canvas id="slaChart" height="180"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    <p>Composite SLA Calculator | Azure Static Web Apps Project</p>
+  </footer>
+</body>
+</html>
